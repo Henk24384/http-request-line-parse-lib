@@ -1,6 +1,6 @@
 {
   "name": "http-request-line-parse-lib",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Extracts the method, target, and HTTP version from a request line.",
   "type": "module",
   "main": "src/index.js",
